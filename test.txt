@@ -1,0 +1,10 @@
+
+Agentic RAG is an AI system that combines
+retrieval augmented generation with autonomous agents.
+
+It can retrieve information from documents,
+process user questions, and generate answers
+using a local language model.
+
+The system uses Qwen 2.5 as its language model
+and Nomic Embed Text for document embeddings.

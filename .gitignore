@@ -1,0 +1,29 @@
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Vector database
+vector_db/
+
+# Local databases
+database/app.db
+
+# Uploaded documents
+uploads/*
+
+# Evaluation output
+evaluation/evaluation_report.json
+evaluation/performance_report.json
+
+# IDE and OS
+.vscode/
+.DS_Store
+Thumbs.db

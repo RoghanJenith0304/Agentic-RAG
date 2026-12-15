@@ -1,0 +1,35 @@
+
+[
+    {
+        "question": "What is Orange Valve Box?",
+        "expected_agent": "document",
+        "expected_keywords": [
+            "Tamil",
+            "parody",
+            "Mrlootbox"
+        ]
+    },
+    {
+        "question": "Show all products in MongoDB.",
+        "expected_agent": "mongodb",
+        "expected_keywords": [
+            "Gaming Laptop",
+            "Mechanical Keyboard",
+            "Gaming Mouse",
+            "Monitor",
+            "Headphones"
+        ]
+    },
+    {
+        "question": "How many products are in the SQLite database?",
+        "expected_agent": "sql",
+        "expected_keywords": [
+            "5"
+        ]
+    },
+    {
+        "question": "Tell me a joke.",
+        "expected_agent": "general",
+        "expected_keywords": []
+    }
+]
